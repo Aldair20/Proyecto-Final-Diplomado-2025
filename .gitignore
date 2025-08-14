@@ -1,0 +1,24 @@
+# Archivos y carpetas temporales
+Library/
+Temp/
+Obj/
+Build/
+Logs/
+UserSettings/
+
+# Archivos de sistema
+Thumbs.db
+.DS_Store
+
+# Configuración de IDE
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# Cache
+/[Aa]ssets/AssetStoreTools*
